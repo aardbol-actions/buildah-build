@@ -1,4 +1,19 @@
 # buildah-build
+
+> [!WARNING]
+> **This fork is archived and no longer maintained.** Its changes (modernized ESLint config, updated
+> dependencies, security fixes) have since been merged and released upstream in
+> [`redhat-actions/buildah-build`](https://github.com/redhat-actions/buildah-build), which is actively
+> maintained and now ahead of this fork — multi-arch builds, a containerized-buildah `buildah-image`
+> input, podman fallback, and shared container-storage handling.
+>
+> Switch to upstream to keep receiving security and dependency updates:
+>
+> ```diff
+> - uses: aardbol-actions/buildah-build@v3.1.0
+> + uses: redhat-actions/buildah-build@v3
+> ```
+
 [![CI checks](https://github.com/aardbol-actions/buildah-build/actions/workflows/ci.yml/badge.svg)](https://github.com/aardbol-actions/buildah-build/actions/workflows/ci.yml)
 [![Build](https://github.com/aardbol-actions/buildah-build/actions/workflows/scratch_build.yml/badge.svg)](https://github.com/aardbol-actions/buildah-build/actions/workflows/scratch_build.yml)
 [![Build from containerfile](https://github.com/aardbol-actions/buildah-build/actions/workflows/containerfile_build.yml/badge.svg)](https://github.com/aardbol-actions/buildah-build/actions/workflows/containerfile_build.yml)
